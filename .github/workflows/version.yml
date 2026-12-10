@@ -27,7 +27,7 @@ jobs:
         uses: browniebroke/read-nvmrc-action@v1
 
       - name: Use Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v3.9.1
         with:
           node-version: ${{ steps.nvmrc.outputs.node_version }}
 

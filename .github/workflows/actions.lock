@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v3.1.0'
         - 'actions/setup-node@v3.9.1'
         - 'browniebroke/read-nvmrc-action@v1'
-        - 'coverallsapp/github-action@master'
+        - 'coverallsapp/github-action@v1.2.5'
         - 'wagoid/commitlint-github-action@v2.2.5'
     '.github/workflows/release.yml':
         - 'actions/checkout@v3.1.0'
@@ -37,8 +37,8 @@ dependencies:
         commit: 'sha1-377268bc49bb9ea619bcf2e504c85805e6bab267'
         owner_id: 861044
         repo_id: 286047152
-    'coverallsapp/github-action@master':
-        ref: 'master'
+    'coverallsapp/github-action@v1.2.5':
+        ref: 'v1.2.5'
         commit: 'sha1-09b709cf6a16e30b0808ba050c7a6e8a5ef13f8d'
         owner_id: 16691566
         repo_id: 200696780
